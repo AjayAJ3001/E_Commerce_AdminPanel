@@ -1,0 +1,11 @@
+{
+    "name": "admin-panel",
+    "version": "1.0.0",
+    "description": "Standalone Admin Panel for E-commerce Project",
+    "scripts": {
+        "start": "npx serve -l 4300"
+    },
+    "dependencies": {
+        "serve": "^14.2.0"
+    }
+}
